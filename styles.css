@@ -1,63 +1,29 @@
 
 body {
     font-family: Arial, sans-serif;
-    margin: 0;
-}
-
-.navbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background-color: #333;
-    color: white;
-    padding: 15px 30px;
-}
-
-.links {
-    display: flex;
-    gap: 20px;
-}
-
-.links a {
-    color: white;
-    text-decoration: none;
-}
-
-.container {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    padding: 20px;
-}
-
-.box {
-    background-color: lightblue;
-    padding: 30px;
     text-align: center;
-    border: 1px solid black;
-    transition: 0.3s;
+    background-color: #f2f2f2;
+    padding: 30px;
 }
 
-.box:hover {
-    background-color: orange;
+h1 {
+    color: darkblue;
+}
+
+#students {
+    margin: 20px;
+    font-size: 18px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: blue;
     color: white;
-    transform: scale(1.05);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
 }
 
-@media (max-width: 600px) {
-    .navbar {
-        flex-direction: column;
-        gap: 15px;
-    }
-
-    .links {
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-
-    .container {
-        grid-template-columns: 1fr;
-    }
+button:hover {
+    background-color: darkblue;
 }
-
-
