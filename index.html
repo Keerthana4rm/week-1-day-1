@@ -1,79 +1,35 @@
 
 <!DOCTYPE html>
-<html lang="en">
-
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>HTML5 Semantic Webpage</title>
-
-    <meta name="description" content="A simple webpage demonstrating HTML5 semantic elements and accessibility.">
+    <title>CSS Layout Project</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
 
-    <!-- Header -->
-    <header>
-        <h1>My First HTML5 Website</h1>
-        <p>Learning HTML5 Structure and Semantics</p>
-    </header>
+    <nav class="navbar">
+        <h2>My Website</h2>
 
-    <!-- Navigation -->
-    <nav aria-label="Main navigation">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#contact">Contact</a>
+        <div class="links">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </div>
     </nav>
 
-    <!-- Main Content -->
-    <main id="home">
+    <h1>Our Services</h1>
 
-        <!-- Article -->
-        <article>
-            <h2>Welcome to My Website</h2>
-            <p>
-                HTML5 provides semantic elements that help
-                organize webpage content clearly.
-            </p>
-        </article>
-
-        <!-- About Section -->
-        <section id="about" aria-labelledby="about-heading">
-            <h2 id="about-heading">About HTML5</h2>
-            <p>
-                HTML5 is used to structure content on web pages.
-                Semantic elements make websites easier to understand.
-            </p>
-        </section>
-
-        <!-- Services Section -->
-        <section id="services" aria-labelledby="services-heading">
-            <h2 id="services-heading">My Learning Goals</h2>
-            <ul>
-                <li>Learn HTML</li>
-                <li>Learn CSS</li>
-                <li>Learn JavaScript</li>
-            </ul>
-        </section>
-
-        <!-- Aside -->
-        <aside aria-label="Additional information">
-            <h3>Did You Know?</h3>
-            <p>
-                Semantic HTML improves accessibility and helps
-                search engines understand content.
-            </p>
-        </aside>
-
-    </main>
-
-    <!-- Footer -->
-    <footer id="contact">
-        <p>&copy; 2026 My First Website. All rights reserved.</p>
-    </footer>
+    <div class="container">
+        <div class="box">Web Design</div>
+        <div class="box">Development</div>
+        <div class="box">Marketing</div>
+        <div class="box">Cloud Computing</div>
+        <div class="box">UI Design</div>
+        <div class="box">SEO</div>
+    </div>
 
 </body>
-
 </html>
+
+
